@@ -34,7 +34,7 @@ Outside of frameworks and risk registers, **I'm a big football fan**—I love fo
 
 I'm always open to connecting with fellow GRC practitioners, security teams, and recruiters.
 
-- **LinkedIn:** linkedin.com/in/ola-bakinson
+- **LinkedIn:** linkedin.com/in/ola-bakinson 
 - **Email:** lekanbakinson@gmail.com
 
 ```
